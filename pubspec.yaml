@@ -11,7 +11,7 @@ workspace:
   - packages/templates
 
 dev_dependencies:
-  melos: ^7.1.1
+  melos: ^8.0.0
 
 melos:
   scripts:
